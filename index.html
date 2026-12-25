@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PulsarEdge Travels - unforgettable journeys and expertly planned travel experiences.">
+  <title>PulsarEdge Travels | Explore Beyond Boundaries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="brand" href="index.html" aria-label="PulsarEdge Travels home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M24 4 42 14v20L24 44 6 34V14L24 4Z"></path>
+            <path d="m14 30 10-18 10 18-10-5-10 5Z"></path>
+          </svg>
+        </span>
+        <span>PulsarEdge <strong>Travels</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="#about">About Us</a>
+        <a class="nav-link" href="#destinations">Destinations</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="#destinations">Explore Now <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Discover your next story</p>
+        <h1>Explore the World,<br><em>One Journey at a Time.</em></h1>
+        <p class="hero-subtitle">Discover amazing destinations, unforgettable experiences and journeys worth remembering.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#destinations">Explore Destinations <span aria-hidden="true">→</span></a>
+          <a class="btn btn-secondary" href="#about"><span class="play-icon" aria-hidden="true">▶</span> Discover More</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#destinations" aria-label="Scroll to destinations">
+        <span>Scroll</span>
+        <i></i>
+      </a>
+    </section>
+
+    <section class="search-strip" aria-label="Trip search">
+      <form class="trip-search">
+        <label>
+          <span>Destination</span>
+          <select name="destination" aria-label="Choose destination">
+            <option value="">Where are you going?</option>
+            <option>Goa</option>
+            <option>Manali</option>
+            <option>Kerala</option>
+            <option>Kashmir</option>
+            <option>Jaipur</option>
+            <option>Ladakh</option>
+          </select>
+        </label>
+        <label>
+          <span>Travel date</span>
+          <input type="text" name="date" placeholder="Select date" onfocus="this.type='date'" aria-label="Travel date">
+        </label>
+        <label>
+          <span>Travellers</span>
+          <select name="travellers" aria-label="Number of travellers">
+            <option>2 Travellers</option>
+            <option>1 Traveller</option>
+            <option>3 Travellers</option>
+            <option>4+ Travellers</option>
+          </select>
+        </label>
+        <button class="search-button" type="submit" aria-label="Search trips">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+          <span>Search</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="destinations section" id="destinations">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark">Handpicked escapes</p>
+          <h2>Popular Destinations</h2>
+        </div>
+        <p>From sunlit shores to soaring peaks, find the journey that feels made for you.</p>
+      </div>
+
+      <div class="destination-grid">
+        <article class="destination-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Palm-lined beach in Goa" loading="lazy">
+            <span class="card-tag">Beach escape</span>
+          </div>
+          <div class="card-content">
+            <h3>Goa</h3>
+            <p>Golden beaches, vibrant culture and unforgettable sunsets by the Arabian Sea.</p>
+            <a href="#contact">Explore More <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Mountain valley in Manali" loading="lazy">
+            <span class="card-tag">Mountain retreat</span>
+          </div>
+          <div class="card-content">
+            <h3>Manali</h3>
+            <p>Snowy adventures and peaceful valleys tucked into the heart of the Himalayas.</p>
+            <a href="#contact">Explore More <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85" alt="Backwaters in Kerala" loading="lazy">
+            <span class="card-tag">Nature & wellness</span>
+          </div>
+          <div class="card-content">
+            <h3>Kerala</h3>
+            <p>Serene backwaters, lush tea gardens and the warmth of authentic local life.</p>
+            <a href="#contact">Explore More <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1598091383021-15ddea10925d?auto=format&fit=crop&w=900&q=85" alt="Snow-covered mountains in Kashmir" loading="lazy">
+            <span class="card-tag">Paradise on earth</span>
+          </div>
+          <div class="card-content">
+            <h3>Kashmir</h3>
+            <p>Picture-perfect lakes, alpine meadows and timeless Himalayan beauty.</p>
+            <a href="#contact">Explore More <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=85" alt="Historic palace in Jaipur" loading="lazy">
+            <span class="card-tag">Royal heritage</span>
+          </div>
+          <div class="card-content">
+            <h3>Jaipur</h3>
+            <p>Majestic forts, pink streets and royal stories in the heart of Rajasthan.</p>
+            <a href="#contact">Explore More <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="destination-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1589802829985-817e51171b92?auto=format&fit=crop&w=900&q=85" alt="High-altitude landscape in Ladakh" loading="lazy">
+            <span class="card-tag">Epic adventure</span>
+          </div>
+          <div class="card-content">
+            <h3>Ladakh</h3>
+            <p>Otherworldly landscapes, crystal lakes and roads made for true explorers.</p>
+            <a href="#contact">Explore More <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="why-us section" id="about">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow dark">The PulsarEdge difference</p>
+        <h2>Why Choose Us?</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18l-2 10H5L3 7Z"></path><path d="m8 7 1-3h6l1 3M8 12h8"></path></svg>
+          </div>
+          <h3>Best Travel Packages</h3>
+          <p>Thoughtfully curated itineraries designed around memorable experiences.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M15 8.5c-.8-.7-1.7-1-3-1-1.7 0-3 1-3 2.3 0 3.5 6 1.7 6 5.2 0 1.3-1.3 2.3-3 2.3-1.3 0-2.5-.4-3.3-1.2M12 5v14"></path></svg>
+          </div>
+          <h3>Affordable Prices</h3>
+          <p>Exceptional trips and transparent pricing that offer real value.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="m8 15 2-6 4 6 2-4M8 12h8"></path></svg>
+          </div>
+          <h3>Expert Travel Planning</h3>
+          <p>Destination specialists make every detail effortless and personal.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2"></path><path d="M4 13h3v5H5a1 1 0 0 1-1-1v-4Zm16 0h-3v5h2a1 1 0 0 0 1-1v-4ZM17 18c-1 2-3 3-5 3"></path></svg>
+          </div>
+          <h3>24/7 Customer Support</h3>
+          <p>Friendly help and reliable support wherever your journey takes you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta-overlay"></div>
+      <div class="cta-content reveal">
+        <p class="eyebrow">Make it happen</p>
+        <h2>Your Next Adventure Starts Here!</h2>
+        <p>Let's make your travel dreams a reality.</p>
+        <a class="btn btn-primary" href="mailto:hello@pulsaredgetravels.com">Plan Your Trip <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><path d="M24 4 42 14v20L24 44 6 34V14L24 4Z"></path><path d="m14 30 10-18 10 18-10-5-10 5Z"></path></svg>
+          </span>
+          <span>PulsarEdge <strong>Travels</strong></span>
+        </a>
+        <p>Explore Beyond Boundaries.</p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v5h4v-5h3l1-4h-4V9c0-.6.4-1 1-1Z"></path></svg></a>
+          <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="m5 4 14 16M19 4 5 20"></path></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Top Destinations</h3>
+        <a href="#destinations">Goa</a>
+        <a href="#destinations">Manali</a>
+        <a href="#destinations">Kerala</a>
+        <a href="#destinations">Kashmir</a>
+      </div>
+
+      <div class="footer-column contact-details">
+        <h3>Contact Us</h3>
+        <a href="tel:+919876543210">+91 98765 43210</a>
+        <a href="mailto:hello@pulsaredgetravels.com">hello@pulsaredgetravels.com</a>
+        <p>123 Travel Avenue, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> PulsarEdge Travels. All rights reserved.</p>
+      <div><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
