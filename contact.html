@@ -1,13 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Contact Us | PulsarEdge Travels</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <h1>Contact Us</h1>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a class="brand" href="index.html">
+                PulsarEdge <strong>Travels</strong>
+            </a>
+
+            <nav class="nav-links">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="index.html#about">About Us</a>
+                <a class="nav-link" href="index.html#destinations">Destinations</a>
+                <a class="nav-link active" href="contact.html">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Main Contact Section -->
+    <main>
+
+        <section class="contact-section" id="contact">
+
+            <div class="contact-heading">
+
+                <p>WE ARE HERE TO HELP</p>
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    Have questions about your next adventure?
+                    Get in touch with PulsarEdge Travels.
+                    We would love to help you plan your journey.
+                </p>
+
+            </div>
+
+
+            <!-- Contact Information -->
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <h2>Get In Touch</h2>
+
+                    <p>
+                        Have a question or need travel assistance?
+                        Contact our team.
+                    </p>
+
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p>info@pulsaredgetravels.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p>+91 9876543210</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p>Pune, Maharashtra, India</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Working Hours</h3>
+                        <p>Monday - Saturday: 9 AM - 6 PM</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+
+                    <h2>Send Us a Message</h2>
+
+                    <form id="contactForm">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                        >
+
+
+                        <label for="subject">Subject</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter subject"
+                            required
+                        >
+
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+
+
+                        <button type="submit">
+                            Send Message
+                        </button>
+
+                        <p id="formMessage" aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 PulsarEdge Travels.
+            All Rights Reserved.
+        </p>
+
+    </footer>
 
 </body>
 </html>
