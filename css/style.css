@@ -501,3 +501,225 @@ img { display: block; width: 100%; }
   *, *::before, *::after { transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+/* =====================================
+   PULSAREDGE TRAVELS - CONTACT PAGE
+===================================== */
+
+/* Main Contact Section */
+
+.contact-section {
+    padding: 80px 8%;
+    background-color: var(--cream);
+    min-height: 80vh;
+}
+
+/* Contact Heading */
+
+.contact-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.contact-heading > p:first-child {
+    color: var(--sky-dark);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.contact-heading h1 {
+    color: var(--navy);
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.contact-heading > p:last-child {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Contact Container */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 35px;
+    max-width: 1100px;
+    margin: auto;
+    align-items: start;
+}
+
+/* Contact Information Card */
+
+.contact-info {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 40px 30px;
+    border-radius: 15px;
+}
+
+.contact-info h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: var(--white);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    margin-bottom: 25px;
+}
+
+.info-item h3 {
+    color: var(--sky);
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.info-item p {
+    color: var(--white);
+    line-height: 1.6;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Contact Form Card */
+
+.contact-form {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+.contact-form h2 {
+    color: var(--navy);
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Form Labels */
+
+.contact-form label {
+    display: block;
+    color: var(--text);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #d9dfe8;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+/* Input Focus Effect */
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--sky-dark);
+}
+
+/* Message Box */
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Submit Button */
+
+.contact-form button {
+    background-color: var(--navy);
+    color: var(--white);
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: var(--sky-dark);
+}
+
+/* Form Message */
+
+#formMessage {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Footer */
+
+.footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .contact-section {
+        padding: 50px 5%;
+    }
+
+    .contact-heading h1 {
+        font-size: 34px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .contact-heading h1 {
+        font-size: 29px;
+    }
+
+    .contact-heading > p:last-child {
+        font-size: 14px;
+    }
+
+    .contact-form h2,
+    .contact-info h2 {
+        font-size: 22px;
+    }
+
+    .contact-form button {
+        width: 100%;
+    }
+
+}
