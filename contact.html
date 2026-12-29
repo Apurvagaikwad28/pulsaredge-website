@@ -1,113 +1,168 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | PulsarEdge Travels</title><link rel="stylesheet" href="css/style.css">
 
-</head><body><!-- Navigation Bar -->
-<header class="navbar">
-    <div class="nav-container">
+    <title>Contact Us | PulsarEdge Travels</title>
 
-        <a href="index.html" class="brand">
-            PulsarEdge Travels
-        </a>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
 
-        <nav class="nav-links">
-            <a href="index.html" class="nav-link">Home</a>
-            <a href="index.html#about" class="nav-link">About Us</a>
-            <a href="index.html#destinations" class="nav-link">Destinations</a>
-            <a href="contact.html" class="nav-link active">Contact</a>
-        </nav>
+<body>
 
-    </div>
-</header>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
 
-<!-- Contact Section -->
-<main>
+            <a href="./index.html" class="brand">
+                PulsarEdge Travels
+            </a>
 
-    <section class="contact-section" id="contact">
+            <nav class="nav-links">
+                <a href="./index.html" class="nav-link">Home</a>
 
-        <div class="contact-heading">
-            <h1>Contact Us</h1>
-            <p>Get in Touch</p>
-            <p>Have questions about your next journey? We are here to help!</p>
+                <a href="./index.html#about" class="nav-link">
+                    About Us
+                </a>
+
+                <a href="./index.html#destinations" class="nav-link">
+                    Destinations
+                </a>
+
+                <a href="./contact.html" class="nav-link active">
+                    Contact
+                </a>
+            </nav>
+
         </div>
+    </header>
 
-        <div class="contact-container">
 
-            <!-- Contact Information -->
-            <div class="contact-info">
+    <!-- Main Contact Section -->
+    <main>
 
-                <h2>Contact Information</h2>
+        <section class="contact-section" id="contact">
 
-                <div class="info-item">
-                    <h3>Email</h3>
-                    <p>info@pulsaredgetravels.com</p>
+            <div class="contact-heading">
+                <h1>Contact Us</h1>
+                <p>Get in Touch</p>
+
+                <p>
+                    Have questions about your next journey?
+                    We are here to help!
+                </p>
+            </div>
+
+
+            <div class="contact-container">
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+
+                    <h2>Contact Information</h2>
+
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <p>info@pulsaredgetravels.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p>+91 9876543210</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Location</h3>
+                        <p>Pune, Maharashtra, India</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Working Hours</h3>
+                        <p>Monday - Saturday: 9 AM - 6 PM</p>
+                    </div>
+
                 </div>
 
-                <div class="info-item">
-                    <h3>Phone</h3>
-                    <p>+91 9876543210</p>
-                </div>
 
-                <div class="info-item">
-                    <h3>Location</h3>
-                    <p>Pune, Maharashtra, India</p>
-                </div>
+                <!-- Contact Form -->
+                <div class="contact-form">
 
-                <div class="info-item">
-                    <h3>Working Hours</h3>
-                    <p>Monday - Saturday: 9 AM - 6 PM</p>
+                    <h2>Send us a Message</h2>
+
+                    <form id="contactForm">
+
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                        <label for="email">Your Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                        >
+
+                        <label for="subject">Subject</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter subject"
+                            required
+                        >
+
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message here"
+                            required
+                        ></textarea>
+
+                        <button type="submit">
+                            Send Message
+                        </button>
+
+                        <p id="formMessage" aria-live="polite"></p>
+
+                    </form>
+
                 </div>
 
             </div>
 
-            <!-- Contact Form -->
-            <div class="contact-form">
+        </section>
 
-                <h2>Send us a Message</h2>
+    </main>
 
-                <form id="contactForm">
 
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name"
-                           placeholder="Enter your name" required>
-
-                    <label for="email">Your Email</label>
-                    <input type="email" id="email" name="email"
-                           placeholder="Enter your email" required>
-
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone"
-                           placeholder="Enter your phone number">
-
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject"
-                           placeholder="Enter subject" required>
-
-                    <label for="message">Your Message</label>
-                    <textarea id="message" name="message"
-                              rows="5" placeholder="Write your message here"
-                              required></textarea>
-
-                    <button type="submit">Send Message</button>
-
-                    <p id="formMessage" aria-live="polite"></p>
-
-                </form>
-
-            </div>
-
-        </div>
-
-    </section>
-
-</main>
-
-<!-- Footer -->
-<footer class="footer">
-    <p>&copy; 2026 PulsarEdge Travels. All Rights Reserved.</p>
-</footer>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 PulsarEdge Travels.
+            All Rights Reserved.
+        </p>
+    </footer>
 
 </body>
 </html>
+
+ 
