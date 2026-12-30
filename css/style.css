@@ -840,3 +840,143 @@ img { display: block; width: 100%; }
     }
 
 }
+/* TOUR PACKAGES SECTION */
+
+.tour-packages-section {
+    padding: 100px 8%;
+    background: #f7f8fa;
+}
+
+.tour-packages-section .section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.tour-packages-section .section-heading h2 {
+    color: #10243a;
+    font-size: 42px;
+    margin: 12px 0;
+    font-family: 'DM Serif Display', serif;
+}
+
+.tour-packages-section .section-heading p {
+    color: #777;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.package-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(16, 36, 58, 0.08);
+    transition: 0.3s ease;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+}
+
+.package-image {
+    height: 240px;
+    position: relative;
+}
+
+.package-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.package-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #10243a;
+    color: white;
+    padding: 8px 13px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.package-content {
+    padding: 24px;
+}
+
+.package-location {
+    color: #a58b5c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.package-content h3 {
+    color: #10243a;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.package-content > p:not(.package-location) {
+    color: #777;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.package-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding: 18px 0;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.package-bottom span {
+    color: #777;
+    font-size: 12px;
+}
+
+.package-bottom strong {
+    color: #10243a;
+    font-size: 18px;
+}
+
+.package-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background: #10243a;
+    color: white;
+    padding: 13px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.package-btn:hover {
+    background: #a58b5c;
+}
+
+@media (max-width: 900px) {
+    .packages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .packages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tour-packages-section {
+        padding: 65px 5%;
+    }
+
+    .tour-packages-section .section-heading h2 {
+        font-size: 32px;
+    }
+}
